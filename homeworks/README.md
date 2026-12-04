@@ -78,8 +78,8 @@ Docker е технология, която позволява създаване
 Изпълнете следните две команди, една след друга:
 
 ```bash
-docker pull ghcr.io/fmipython/pygrader:hw1
-docker run --rm -v <path_to_homework>:/tmp/project_bind ghcr.io/fmipython/pygrader:hw1
+docker pull ghcr.io/fmipython/pygrader:hw3
+docker run --rm -v <path_to_homework>:/tmp/project_bind ghcr.io/fmipython/pygrader:hw3
 ```
 
 `<path_to_homework> е пълния път до директорията, в която се намира вашето решение.`

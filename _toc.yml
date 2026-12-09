@@ -34,7 +34,7 @@ parts:
     - file: workshops/workshop2/workshop2_solutions
   - file: workshops/workshop3/workshop3
     sections:
-    - file: workshops/workshop3/workshop3_solutions
+    - file: workshops/workshop3/workshop3_solution
 
 
 - caption: Проекти
